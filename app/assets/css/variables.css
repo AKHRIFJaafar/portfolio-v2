@@ -1,0 +1,77 @@
+/* =============================================
+   Google Fonts
+   ============================================= */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Russo+One&display=swap");
+
+/* =============================================
+   Design Tokens — :root
+   ============================================= */
+:root {
+  /* ----------------------------------
+     Font Families
+  ------------------------------------ */
+  --tj-ff-body: "Sora", sans-serif;
+  --tj-ff-heading: "Sora", sans-serif;
+  --tj-ff-russo: "Russo One", sans-serif;
+  --tj-ff-fontawesome: "Font Awesome 6 Pro";
+
+  /* ----------------------------------
+     Colors
+  ------------------------------------ */
+  --tj-body: #dddddd;
+  --tj-white: #ffffff;
+  --tj-off-white: #f6f3fc;
+  --tj-black: #000000;
+  --tj-black-2: #050709;
+  --tj-black3: #5c6266;
+  --tj-black4: #585859;
+  --tj-heading-primary: #102039;
+  --tj-heading-secondary: #ea1826;
+  --tj-theme-primary: #8750f7;
+  --tj-theme-primary-1: #2400ff;
+  --tj-theme-primary-2: #9b8dff;
+  --tj-theme-primary-3: #4654f9;
+  --tj-theme-secondary: #2a1454;
+  --tj-theme-accent-1: #0f0715;
+  --tj-theme-accent-2: #140c1c;
+  --tj-grey-1: #747779;
+  --tj-grey-2: #d9d9d9;
+  --tj-grey-3: #dddddd;
+  --tj-grey-4: #22272c;
+  --tj-grey-5: #636363;
+  --tj-grey-6: #1b262e;
+  --tj-bg: #0c1115;
+  --tj-bg-2: #0e1418;
+  --tj-bg-3: #10171c;
+  --tj-bg-4: #151b1f;
+  --tj-border: #1b2227;
+  --tj-border1: #2a343c;
+
+  /* ----------------------------------
+     Font Weights
+  ------------------------------------ */
+  --tj-fw-normal: normal;
+  --tj-fw-elight: 200;
+  --tj-fw-light: 300;
+  --tj-fw-regular: 400;
+  --tj-fw-medium: 500;
+  --tj-fw-sbold: 600;
+  --tj-fw-bold: 700;
+  --tj-fw-ebold: 800;
+  --tj-fw-black: 900;
+
+  /* ----------------------------------
+     Font Sizes
+  ------------------------------------ */
+  --tj-fz-body: 15px;
+  --tj-fz-btn: 15px;
+  --tj-fz-p: 18px;
+  --tj-fz-h1: 65px;
+  --tj-fz-h2: 45px;
+  --tj-fz-h3: 30px;
+  --tj-fz-h4: 24px;
+  --tj-fz-h5: 22px;
+  --tj-fz-h6: 18px;
+  --tj-fz-sub-title: 36px;
+}

@@ -1,0 +1,114 @@
+.tj-footer-area {
+   background: var(--tj-theme-accent-1);
+   padding: 50px 0 20px;
+}
+
+.footer-logo-box {
+   max-width: 75px;
+   width: 100%;
+   margin: 0 auto 35px;
+}
+
+.footer-logo-box a {
+   display: inline-block;
+}
+
+.footer-menu ul {
+   margin: 0 0 27px;
+   padding: 0;
+   list-style: none;
+   display: -webkit-box;
+   display: -ms-flexbox;
+   display: flex;
+   -ms-flex-wrap: wrap;
+   flex-wrap: wrap;
+   -webkit-box-align: center;
+   -ms-flex-align: center;
+   align-items: center;
+   -webkit-box-pack: center;
+   -ms-flex-pack: center;
+   justify-content: center;
+   gap: 35px;
+}
+
+.footer-menu ul li a {
+   color: var(--tj-white);
+   font-size: var(--tj-fz-btn);
+   font-weight: var(--tj-fw-bold);
+   text-decoration: none;
+   position: relative;
+}
+
+.footer-menu ul li a::before {
+   content: "";
+   position: absolute;
+   width: 100%;
+   height: 2px;
+   border-radius: 4px;
+   background: var(--tj-theme-primary);
+   background: -o-linear-gradient(
+      190deg,
+      var(--tj-theme-secondary) 0%,
+      var(--tj-theme-primary) 100%
+   );
+   background: linear-gradient(
+      260deg,
+      var(--tj-theme-secondary) 0%,
+      var(--tj-theme-primary) 100%
+   );
+   bottom: -1px;
+   left: 0;
+   -webkit-transform-origin: right;
+   -ms-transform-origin: right;
+   transform-origin: right;
+   -webkit-transform: scaleX(0);
+   -ms-transform: scaleX(0);
+   transform: scaleX(0);
+   -webkit-transition: -webkit-transform 0.3s ease-in-out;
+   transition: -webkit-transform 0.3s ease-in-out;
+   -o-transition: transform 0.3s ease-in-out;
+   transition: transform 0.3s ease-in-out;
+   transition: transform 0.3s ease-in-out, -webkit-transform 0.3s ease-in-out;
+}
+
+.footer-menu ul li a:hover::before {
+   -webkit-transform-origin: left;
+   -ms-transform-origin: left;
+   transform-origin: left;
+   -webkit-transform: scaleX(1);
+   -ms-transform: scaleX(1);
+   transform: scaleX(1);
+}
+
+.copy-text p {
+   margin-bottom: 0;
+   color: var(--tj-theme-primary);
+   font-weight: var(--tj-fw-light);
+}
+
+.copy-text p > a {
+   text-decoration: none;
+   color: inherit;
+   font-weight: var(--tj-fw-medium);
+   font-family: inherit;
+}
+
+.copy-text p > a:hover {
+   color: var(--tj-theme-primary);
+}
+
+
+@media only screen and (max-width: 767px) {
+   .tj-footer-area {
+      padding: 60px 0 20px;
+   }
+
+   .footer-menu ul {
+      margin: 0 0 25px;
+      gap: 10px 15px;
+   }
+
+   .copy-text p {
+      font-size: 14px;
+   }
+}
